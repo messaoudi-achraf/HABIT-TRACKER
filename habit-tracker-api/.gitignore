@@ -1,0 +1,76 @@
+# Maven build output
+/target/
+
+# Application jars
+*.jar
+*.war
+*.ear
+
+# Java class files
+*.class
+
+# Maven specific
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# Logs and temp files
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+*.swp
+
+# Test / coverage reports
+surefire-reports/
+failsafe-reports/
+jacoco.exec
+coverage/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Application data (database files)
+/data/
+*.mv.db
+*.trace.db
+
+# Environment / secret files
+.env
+.env.local
+.env.*.local
+secrets.*
+
+# Misc
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

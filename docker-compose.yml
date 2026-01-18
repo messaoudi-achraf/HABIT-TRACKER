@@ -1,0 +1,18 @@
+version: '3.8'
+services:
+  backend:
+    build: ./habit-tracker-api
+    ports:
+      - "8080:8080"
+    volumes:
+      - habit-data:/app/data
+
+  frontend:
+    build: ./habit-tracker
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  habit-data:
